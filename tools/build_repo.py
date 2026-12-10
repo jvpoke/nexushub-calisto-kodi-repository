@@ -70,7 +70,7 @@ def main() -> None:
     (ROOT / "addons.xml.md5").write_text(digest, encoding="ascii")
 
     # Package the repository addon for initial installation.
-    repo_zip = REPO_DIR / f"{REPO_ID}-1.0.0.zip"
+    repo_zip = REPO_DIR / f"{REPO_ID}-1.0.1.zip"
     if repo_zip.exists():
         repo_zip.unlink()
     with zipfile.ZipFile(repo_zip, "w", zipfile.ZIP_DEFLATED) as zf:
