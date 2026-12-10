@@ -11,10 +11,10 @@ Repositório Kodi para distribuição e atualização automática do addon `plug
    - `nexushub-calisto-kodi-repository` pelo nome exato do repositório.
 4. Execute `python3 tools/build_repo.py`.
 5. Faça commit e push para a branch `main`.
-6. Ative **Settings → Pages → GitHub Actions**.
+6. Em **Settings → Pages**, selecione **Deploy from a branch**, branch `main`, pasta `/ (root)`, e clique em **Save**.
 7. No Kodi, instale o arquivo `addons/repository.nexushub.calisto/repository.nexushub.calisto-1.0.0.zip`.
 
-O workflow incluído publica a pasta como site estático. Depois de instalado, o Kodi consulta `addons.xml` e verifica `addons.xml.md5`; quando uma versão maior do addon é publicada, ela aparece como atualização normal do Kodi.
+A branch `main` é publicada como site estático. Depois de instalado, o Kodi consulta `addons.xml` e verifica `addons.xml.md5`; quando uma versão maior do addon é publicada, ela aparece como atualização normal do Kodi.
 
 ## Como lançar uma nova versão
 
