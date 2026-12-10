@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+    <addon id="plugin.program.nexushub.calisto" name="NexusHub-Calisto" version="3.7.0" provider-name="Johne Vitor">
+        <requires>
+            <import addon="xbmc.python" version="3.0.0" />
+        </requires>
+        <extension point="xbmc.python.pluginsource" library="default.py">
+            <provides>executable</provides>
+        </extension>
+        <extension point="kodi.context.item">
+            <menu id="kodi.core.main">
+                <item library="context_quickmenu.py">
+                    <label>Menu rápido</label>
+                    <visible>true</visible>
+                </item>
+            </menu>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="pt_BR">Gerenciador modular de favoritos, player externo, cache e atalhos</summary>
+            <description lang="pt_BR">Central de ferramentas com pastas ilimitadas de favoritos, menu rápido contextual, player externo persistente via playercorefactory.xml, limpeza inteligente de cache pós-saída, biblioteca .strm, travamento dinâmico de visualização e mapeamento completo de controle remoto.</description>
+            <summary lang="en_GB">Modular manager for favorites, external player, cache and shortcuts</summary>
+            <description lang="en_GB">Utility suite featuring unlimited favorite folders, contextual quick menu, persistent external player via playercorefactory.xml, deferred post-exit cache cleanup, .strm library, dynamic viewtype locking and full remote control keymapping.</description>
+            <platform>all</platform>
+            <license>MIT</license>
+            <assets>
+                <icon>icon.png</icon>
+                <fanart>fanart.jpg</fanart>
+            </assets>
+            <news>v3.7.0 - Mapeamento de controle remoto com captura em tempo real, lista completa de teclas do controle e múltipla seleção de ações (addons, abas do Kodi, favoritos e Menu rápido).</news>
+        </extension>
+    </addon>
+</addons>
